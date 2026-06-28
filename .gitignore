@@ -1,0 +1,21 @@
+# Data (file terlalu besar)
+data/creditcard.csv
+data/*.csv
+
+# Models
+models/*.pkl
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
